@@ -4,7 +4,7 @@ Disponibilidad
 
 1. Como vendedor, cuando realice la consulta de las cantidades de un producto, dado que el sistema opera normalmente, quiero ver las cantidades existentes en las bodegas de CCP para poder saber cuántas cantidades puedo vender. Esto debe suceder el 99,9 % de las veces.
 		
-2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluídos para garantizar la entrega de los productos al cliente. Esto debe suceder el 99,9% de las veces.
+2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluidos para garantizar la entrega de los productos al cliente. Esto debe suceder el 99,9% de las veces.
 		
 3. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera normalmente, quiero ver el estado de la venta y sus detalles para realizar un seguimiento de la misma. Esto debe pasar el 99% de las veces
 		
@@ -16,7 +16,7 @@ Latencia
 
 1. Como vendedor cuando realice la consulta de las cantidades de un producto, dado que el sistema opera normalmente, quiero ver las cantidades existentes en las bodegas de CCP para poder saber cuántas cantidades puedo vender. Esto debe suceder en 5 segundos.
 		
-2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluídos para garantizar la entrega de los productos al cliente. Esto debe suceder en 3 segundos
+2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluidos para garantizar la entrega de los productos al cliente. Esto debe suceder en 3 segundos
 		
 3. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera normalmente, quiero ver el estado de la venta y sus detalles para realizar un seguimiento de la misma. Esto debe pasar en 3 segundos
 		
@@ -47,5 +47,259 @@ Escalabilidad
 4. Como vendedor, cuando consulto la lista de precios, dado que el sistema opera con sobrecarga, quiero ver las promociones vigentes para cada producto para brindar una mejor asesoría. Esto debe pasar el 99% de las veces en menos de 7 segundos incluso con 250 vendedores consultando al tiempo, hasta por una hora.
 
 5. Como vendedor, cuando realizo visitas a los clientes, dado que el sistema opera con sobrecarga, quiero cargar imágenes del estado de mis productos en los establecimientos de los clientes para tener evidencia de los hallazgos encontrados. Esto debe pasar en menos de 5 segundos el 90% de las veces incluso con 250 vendedores realizando la misma operación hasta por una hora.
+
+
+STAKEHOLDER: Coordinador de Bodega	
+
+Disponibilidad	
+
+1. Como coordinador de bodega, cuando consulte un producto en bodega de una orden de pedido, dado que el sistema opera normalmente, quiero ver las bodegas más cercanas al establecimiento del cliente que tienen dicho producto y sus cantidades para estimar las mejores rutas de despacho. Esto debe suceder el 99.9% de las veces
+		
+2.  Como coordinador de bodega, cuando consulte la posición de un vehículo, dado que el sistema opera normalmente, quiero ver su ubicación en un mapa para realizar seguimiento de los despachos. Esto debe suceder el 99.9% de las veces.
+		
+3. Como coordinador de bodega, cuando informe el estado de un producto, dado que el sistema opera normalmente, quiero enviar una orden de reaprovisionamiento al personal de compras de un producto en particular. Esto debe suceder el 99% de las veces
+		
+4. Como coordinador de bodega, cuando programe los despachos, dado que el sistema opera normalmente, quiero crear un cronograma de rutas para los conductores. Esto debe suceder el 99% de las veces
+		
+5. Como coordinador de bodega, cuando consulte el inventario, dado que el sistema opera en sobrecarga, quiero ver las cantidades de los productos. Esto debe suceder el 99% de las veces
+	
+Latencia
+	
+1. Como coordinador de bodega, cuando consulte un producto en bodega de una orden de pedido, dado que el sistema opera normalmente, quiero ver las bodegas más cercanas al establecimiento del cliente que tienen dicho producto y sus cantidades para estimar las mejores rutas de despacho. Esto debe suceder en menos de 5 segundos
+		
+2.  Como coordinador de bodega, cuando consulte la posición de un vehículo, dado que el sistema opera normalmente, quiero ver su ubicación en un mapa para realizar seguimiento de los despachos. Esto debe suceder en menos de 5 segundos
+		
+3. Como coordinador de bodega, cuando informe el estado de un producto, dado que el sistema opera normalmente, quiero enviar una orden de reaprovisionamiento al personal de compras de un producto en particular. Esto debe suceder en menos de 3 segundos
+		
+4. Como coordinador de bodega, cuando programe los despachos, dado que el sistema opera normalmente, quiero crear un cronograma de rutas para los conductores. Esto debe suceder en menos de 5 segundos
+		
+5. Como coordinador de bodega, cuando consulte el inventario, dado que el sistema opera en sobrecarga, quiero ver las cantidades de los productos. Esto debe suceder en menos de 7 segundos
+	
+Seguridad	
+
+1. Como coordinador de bodega, cuando genere una orden de reaprovisionamiento, dado que el sistema opera normalmente, quiero ser el único autorizado para generar estas órdenes. Esto debe pasar el 100% de las veces
+		
+2. Como coordinador de bodega, cuando consulte la información de inventario, dado que el sistema opera normalmente, quiero dar acceso a esa información a mi personal a cargo. Esto debe pasar el 100% de las veces
+		
+3.  Como coordinador de bodega, cuando consulte la posición de un vehículo, dado que el sistema opera normalmente, quiero ser el único autorizado para ver esta información. Esto debe suceder el 100% de las veces
+		
+4. Como coordinador de bodega, cuando reporte los productos próximos a perecer, dado que el sistema opera normalmente, quiero ser el único autorizado para informar dicha situación. Esto debe suceder el 100% de las veces
+		
+5. Como coordinador de bodega, cuando consulte el inventario, dado que el sistema esta bajo ataque, quiero cifrar la información del inventario para evitar el robo de dicha información. Esto debe suceder el 99% de las veces
+	
+Escalabilidad	
+
+1.  Como coordinador de bodega, cuando consulte la posición de todos los vehículos de transporte, dado que el sistema opera normalmente, quiero ver la posición de cada vehículo en un mapa, sin importar que sean 100 vehículos. Esto debe suceder el 99% de las veces en menos de 10 segundos.
+		
+2. Como coordinador de bodega, cuando realice una carga masiva de productos, dado que el sistema opera normalmente, quiero cargar masivamente nuevos productos que ingresan al inventario. Esto debe suceder el 99% de las veces en menos de 10 segundos
+		
+3. Como coordinador de bodega, cuando acceda a las órdenes generadas, dado que el sistema opera con sobrecarga, quiero consultar todas las órdenes de pedidos generadas por los vendedores sin importar que sean 1500 ordenes generadas en un mismo día. Esto debe suceder en menos de 10 segundos el 99% de las veces.
+		
+4. Como coordinador de bodega, cuando tenga productos próximos a perecer, dado que el sistema opera normalmente, quiero tener un listado ordenado priorizando los productos más cercanos a su fecha de vencimiento, sin importar que la lista continúe creciendo. Esto debe pasar el 99,9% de las veces en menos de 10 segundos
+		
+5.  Como coordinador de bodega, cuando consulte la posición de todos los vehículos de transporte, dado que el sistema opera con sobrecarga, quiero ver la posición de cada vehículo en un mapa, sin importar que sean 100 vehículos. Esto debe suceder el 99% de las veces en menos de 15 segundos.
+
+STAKEHOLDER: Administrador 	
+
+Disponibilidad	
+
+1. Como administrador, cuando realice la solicitud de un reporte de ventas mensuales, dado que el sistema opera normalmente, quiero ver el reporte de ventas del mes seleccionado para poder generar un informe ante un comité de ventas. Esto debe suceder el 99% de las veces.
+		
+2.  Como administrador, cuando consulto el estado financiero de la empresa, dado que el sistema opera normalmente, quiero que el sistema genere un reporte con la información financiera de CPP. Esto debe suceder el 99,9% de las veces.
+		
+3. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes e informes, para apoyar los procesos de negocio. Esto debe suceder el 99,9% de las veces
+		
+4. Como administrador, cuando consulte el cumplimiento de metas de un vendedor, dado que el sistema opera en condiciones normales, quiero ver el porcentaje de cumplimiento y la fecha límite para cumplir la meta de dicho vendedor. Esto debe pasar el 99% de las veces
+		
+5. Como administrador del ERP, cuando consulte el listado de usuarios que han accedido al sistema, dado que el sistema opera en condiciones normales, quiero ver el listado con las actividades realizadas por cada usuario dentro de la plataforma. Esto debe pasar el 99% de las veces
+	
+Latencia	
+
+1. Como administrador, cuando realice la solicitud de un reporte de ventas mensuales, dado que el sistema opera normalmente, quiero ver el reporte de ventas del mes seleccionado para poder generar un informe ante un comité de ventas. Esto debe suceder en menos de 5 segundos
+		
+2.  Como administrador, cuando consulto el estado financiero de la empresa, dado que el sistema opera normalmente, quiero que el sistema genere un reporte con la información financiera de CPP. Esto debe suceder en menos de 5 segundos
+		
+3. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes e informes, para apoyar los procesos de negocio. Esto debe suceder en menos de 5 segundos
+		
+4. Como administrador, cuando consulte el cumplimiento de metas de un vendedor, dado que el sistema opera en condiciones normales, quiero ver el porcentaje de cumplimiento y la fecha límite para cumplir la meta de dicho vendedor. Esto debe pasar en menos de 3 segundos
+		
+5. Como administrador del ERP, cuando consulte el listado de usuarios que han accedido al sistema, dado que el sistema opera en condiciones normales, quiero ver el listado con las actividades realizadas por cada usuario dentro de la plataforma. Esto debe pasar en menos de 7 segundos
+	
+Seguridad	
+
+1. Como administrador, cuando consulto el estado financiero de la empresa, dado que el sistema opera normalmente, quiero que el sistema de acceso a esa información solo a usuarios autorizados. Esto debe suceder el 100% de las veces.
+		
+2. Como administrador, cuando consulte el estado de las metas de venta mensuales por vendedor, dado que el sistema opera normalmente, quiero que el sistema restrinja el acceso a esa información sólo a mi rol y al vendedor consultado. Esto debe suceder el 100% de las veces.
+		
+3. Como administrador cuando verifique las opciones de seguridad de las rutas de los conductores, dado que el sistema opera en modo normal, quiero verificar que solo usuarios autorizados puedan acceder a esta información para evitar riesgos en robos del efectivo que manejan los conductores. El porcentaje de exactitud para detectar intentos de ingresos no autorizados debe ser del 100%.
+		
+4. Como administrador, cuando verifique las opciones de seguridad del ERP, dado que el sistema opera en modo normal, quiero que solo usuarios autorizados puedan modificar los datos si es necesario, para evitar cambios con intereses de terceros. El porcentaje de exactitud para detectar intentos de modificación no autorizados debe ser del 100%.
+		
+5. Como administrador, cuando consulte información del ERP, dado que el sistema esta bajo ataque, quiero cifrar la información para evitar su robo. Esto debe pasar el 100% de las veces
+	
+Escalabilidad	
+
+1. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes de ventas, para apoyar los procesos de negocio. Esto debe suceder en menos de 1 día, para reportes de datos comprendidos en períodos de 2 días a 2 años de antigüedad.  
+		
+2. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes de inventario, para apoyar los procesos de negocio. Esto debe suceder en menos de 1 día, para reportes de datos comprendidos en períodos de 2 días a 2 años de antigüedad.  
+		
+3. Como administrador, cuando genero un reporte de análisis del cliente, dado que el sistema opera en condiciones normales, quiero generar informes de análisis por cada uno de los clientes que maneja CCP sin importar el número de clientes que se tienen. Esto debe suceder en menos de 2 horas el 99% de las veces cuando el número de clientes supera los 150
+		
+4. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes de salarios y personal, para apoyar los procesos de negocio. Esto debe suceder en menos de 10 segundos, para reportes de de más de 200 personas el 99% de las veces
+		
+5. Como administrador del negocio de CCP, cuando acceda al ERP, dado que el sistema opera en condiciones normales, quiero generar reportes financieros para diferentes períodos Esto debe suceder en menos de 1 minuto el 99% de las veces para más de 50 reportes
+
+STAKEHOLDER: Cliente	
+
+Disponibilidad	
+
+1. Como cliente, cuando consulte mi pedido, dado que el sistema opera normalmente, quiero conocer el estado (generado, despachado, entregado) y su información general. Esto debe pasar el 99,9% de las veces
+		
+2.  Como cliente, cuando realice el pago de mi pedido, dado que el sistema opera normalmente, quiero realizar mis pagos de forma electrónica por medio de una pasarela de pagos. Esto debe pasar el 99,9% de las veces 
+		
+3. Como cliente, cuando consulte promociones, dado que el sistema opera normalmente, quiero ver las promociones generales de los productos que maneja CPP a través de la app. Esto debe pasar el 99,9% de las veces.
+		
+4. Como cliente, cuando requiera un informe de mis últimas compras, dado que el sistema opera normalmente, quiero tener la información de los productos que he comprado recientemente. Esto debe pasar el 99,9% de las veces
+		
+5. Como cliente, cuando consulte los soportes de compra, dado que el sistema opera normalmente, quiero descargar los recibos y facturas de mis pedidos . Esto debe pasar el 99,9% de las veces
+	
+Latencia	
+
+1. Como cliente, cuando consulte mi pedido, dado que el sistema opera normalmente, quiero conocer el estado (generado, despachado, entregado) y su información general. Esto debe pasar en menos de 3 segundos
+		
+2.  Como cliente, cuando realice el pago de mi pedido, dado que el sistema opera normalmente, quiero realizar mis pagos de forma electrónica por medio de una pasarela de pagos. Esto debe pasar en menos de 3 segundos
+		
+3. Como cliente, cuando consulte promociones, dado que el sistema opera normalmente, quiero ver las promociones generales de los productos que maneja CPP a través de la app. Esto debe pasar en menos de 5 segundos
+		
+4. Como cliente, cuando requiera un informe de mis últimas compras, dado que el sistema opera normalmente, quiero tener la información de los productos que he comprado recientemente. Esto debe pasar en menos de 5 segundos
+		
+5. Como cliente, cuando consulte los soportes de compra, dado que el sistema opera normalmente, quiero descargar los recibos y facturas de mis pedidos . Esto debe pasar en menos de 3 segundos
+	
+Seguridad	
+
+1.  Como cliente, cuando realice el pago de mi pedido, dado que el sistema opera normalmente, quiero realizar mis pagos electrónicos de forma segura. Esto debe pasar el 100% de las veces
+		
+2. Como cliente, cuando realice el pago de un pedido, dado que el sistema opera normalmente, quiero recibir la confirmación del  pago con un documento con clave de seguridad para evitar que personas no autorizadas consulten esa información. Esto debe pasar el 100% de las veces
+		
+3. Como cliente, cuando ingrese a la app, dado que el sistema opera normalmente, quiero acceder con un usuario y contraseña para consultar exclusivamente los pedidos realizados para mi negocio. Esto debe pasar el 100% de las veces
+		
+4. Como cliente, cuando realice pagos electrónicos, dado que el sistema se encuentra bajo ataque, quiero cifrar los datos de tarjetas, cuentas y demás información financiera para evitar robos. Esto debe suceder el 100% de las veces
+		
+5. Como cliente, cuando un vendedor recopila información de mi negocio, dado que el sistema se encuentra bajo ataque, quiero que dicha información sea inaccesible para personas no autorizadas. Esto debe suceder el 100% de las veces
+	
+Escalabilidad	
+
+1. Como cliente, cuando consulte mi pedido, dado que el sistema opera en sobrecarga, quiero conocer el estado (generado, despachado, entregado) y su información general sin importar que otros clientes también estén realizando una consulta. Esto debe pasar en menos de 5 segundos el 99% de las veces
+		
+2. Como Cliente de CCP, cuando realice el pago de los pedidos, dado que el sistema opera con sobrecarga, quiero poder completar la transacción sin importar que los demás clientes estén realizando transacciones simultáneamente. Esto debe pasar el 99,99% de las veces
+		
+3. Como cliente, cuando requiera un informe de mis últimas compras, dado que el sistema opera con sobre carga, quiero tener un reporte de los productos que he comprado recientemente sin importar que otros clientes estén realizando la misma solicitud. Esto debe pasar en menos de 8 segundos el 99% de las veces
+		
+4. Como coordinador de bodega, cuando tenga productos próximos a perecer, dado que el sistema opera normalmente, quiero tener un listado ordenado priorizando los productos más cercanos a su fecha de vencimiento, sin importar que la lista continúe creciendo. Esto debe pasar el 99,9% de las veces en menos de 10 segundos
+		
+5. Como cliente, cuando consulte los soportes de compra, dado que el sistema opera con sobrecarga, quiero descargar los recibos y facturas de mis pedidos sin importar que los demás clientes estén realizando la misma solicitud. Esto debe pasar en menos de 5 segundos el 99,9% de las veces.
+
+STAKEHOLDER: Conductores	
+
+Disponibilidad	
+1. Como conductor, cuando consulte el itinerario, dado que el sistema opera en condiciones normales, quiero ver mis rutas programadas del día consultado. Esto debe pasar el 99% de las veces
+		
+2. Como conductor, cuando realice la consignación de los pagos recibidos en efectivo, dado que el sistema opera en condiciones normales, quiero cargar en la app el comprobante de la consignación realizada. Esto debe pasar el 99% de las veces
+		
+3. Como conductor, cuando entrego el pedido al cliente, dado que el sistema opera en condiciones normales, quiero actualizar el estado del pedido a 'entregado' para informar que el pedido se le entregó al cliente. Esto debe pasar el 99% de las veces
+		
+4. Como conductor, cuando estoy realizando la ruta, dado que el sistema opera en condiciones normales, quiero compartir mi ubicación por medio de la app para el seguimiento de los despachos. Esto debe pasar el 99,99% de las veces
+		
+5. Como conductor, cuando recibo solicitudes de cancelación o reprogramación de entregas, dado que el sistema opera en condiciones normales, quiero actualizar el estado de entrega del pedido de acuerdo a la solicitud recibida. Esto debe pasar el 99,9% de las veces
+	
+Latencia	
+
+1. Como conductor, cuando consulte el itinerario, dado que el sistema opera en condiciones normales, quiero ver mis rutas programadas del día consultado. Esto debe pasar en menos de 5 segundos
+		
+2. Como conductor, cuando realice la consignación de los pagos recibidos en efectivo, dado que el sistema opera en condiciones normales, quiero cargar en la app el comprobante de la consignación realizada. Esto debe pasar en menos de 5 segundos
+		
+3. Como conductor, cuando entrego el pedido al cliente, dado que el sistema opera en condiciones normales, quiero actualizar el estado del pedido a 'entregado' para informar que el pedido se le entregó al cliente. Esto debe pasar en menos de 3 segundos
+		
+4. Como conductor, cuando estoy realizando la ruta, dado que el sistema opera en condiciones normales, quiero compartir mi ubicación por medio de la app para el seguimiento de los despachos. La ubicación se debe actualizar en menos de 10 segundos
+		
+5. Como conductor, cuando recibo solicitudes de cancelación o reprogramación de entregas, dado que el sistema opera en condiciones normales, quiero actualizar el estado de entrega del pedido de acuerdo a la solicitud recibida. Esto debe pasar en menos de 3 segundos
+Seguridad
+
+1. Como conductor, cuando entregue los pedidos, dado que el sistema se encuentra bajo ataque, quiero que usuarios no autorizados no puedan consultar mi ubicación para garantizar mi seguridad. Esto debe pasar el 100% de las veces
+		
+2. Como conductor, cuando consulte mi itinerario, dado que el sistema se encuentra bajo ataque, quiero que usuarios no autorizados no puedan consultar mis rutas programadas. Esto debe pasar el 100% de las veces
+		
+3. Como conductor, cuando ingrese a la app, dado que el sistema opera normalmente, quiero que haya un proceso de autenticación el cual valida si se ha intentado ingresar más de 3 veces bloquee la cuenta y solo la pueda desbloquear con mi correo corporativo para evitar accesos no autorizados. Esto debe pasar el 100% de las veces
+		
+4. Como conductor, cuando consulte los productos que transportaré, dado que el sistema esta bajo ataque, quiero que esa información esté cifrada para evitar posibles robos. Esto debe pasar el 100% de las veces
+		
+5. Como conductor, cuando actualice el estado de entrega de un pedido, quiero ser el único autorizado para modificar el estado de entrega de mis pedidos de acuerdo a las solicitudes de cancelación o reprogramación recibidas por parte del cliente. Esto debe pasar el 100% de las veces 
+	
+Escalabilidad	
+
+1. Como conductor, cuando estoy realizando la ruta, dado que el sistema opera en condiciones normales, quiero compartir mi ubicación por medio de la app para el seguimiento de los despachos sin importar que los demás conductores estén compartiendo su ubicación al mismo tiempo. Esto debe pasar el 99,99% de las veces
+		
+2. Como conductor, cuando consulto el estado de entrega de mis pedidos, quiero verificar el estado para cada uno de los pedidos que me asignaron sin importar el número de conductores que están realizando consultas de forma simultánea. Esto debe pasar el 99% de las veces en menos de 5 segundos
+		
+3. Como conductor, cuando realice la consignación de los pagos recibidos en efectivo, dado que el sistema opera con sobrecarga, quiero cargar en la app el comprobante de la consignación realizada, sin importar que todos los conductores estén realizando la acción simultáneamente. Esto debe pasar en menos de 8 segundos el 99% de las veces
+		
+4. Como conductor, cuando consulte los productos que transportaré, dado que el sistema esta en condiciones normales, quiero que esa información la pueda consultar sin importar que todos los conductores estén realizando la misma consulta simultáneamente. Esto debe pasar el 99% de las veces en mens de 5 segundos
+		
+5. Como conductor, cuando consulto las rutas para los pedidos, dado que el sistema se encuentra en sobrecarga, quiero visualizar las rutas de entrega programadas para el día sin importar que los demás conductores estén consultando las rutas de forma simultánea. Esto debe pasar el 99% de las veces en menos de 7 segundos.
+
+STAKEHOLDER: Personal de compras	
+
+Disponibilidad	
+
+1. Como personal de compras, cuando consulte las alertas generadas desde el inventario, dado que el sistema opera en condiciones normales, quiero verificar las alertas de productos próximos a agotarse para realizar el proceso de compra con los fabricantes. Esto debe pasar el 99,9% de las veces
+		
+2. Como personal de compras, cuando consulte las alertas generadas desde el inventario, dado que el sistema opera en condiciones normales, quiero verificar las alertas de productos perecederos que están próximos a cumplir su fecha de vencimiento para realizar el proceso de compra con los fabricantes. Esto debe pasar el 99,9% de las veces
+		
+3. Como personal de compras, cuando vaya a programar una orden de compra de algún producto, dado que el sistema opera en condiciones normales, quiero consultar el comportamiento histórico de los productos para determinar las cantidades adecuadas que se deben comprar. Esto debe pasar el 99,9% de las veces
+		
+4. Como personal de compras, cuando consulte el listado de proveedores, dado que el sistema opera en condiciones normales, quiero administrar el listado de proveedores con los que cuenta CCP para gestionar la base de datos. Esto debe pasar el 99% de las veces
+		
+5. Como personal de compras, cuando ingrese al ERP, dado que el sistema opera en condiciones normales, quiero consultar las compras realizadas en determinados períodos para generar reportes financieros de CCP. Esto debe pasar el 99,9% de las veces
+	
+Latencia	
+
+1. Como personal de compras, cuando consulte las alertas generadas desde el inventario, dado que el sistema opera en condiciones normales, quiero verificar las alertas de productos próximos a agotarse para realizar el proceso de compra con los fabricantes. Esto debe pasar en menos de 5 segundos
+		
+2. Como personal de compras, cuando consulte las alertas generadas desde el inventario, dado que el sistema opera en condiciones normales, quiero verificar las alertas de productos perecederos que están próximos a cumplir su fecha de vencimiento para realizar el proceso de compra con los fabricantes. Esto debe pasar en menos de 5 segundos
+		
+3. Como personal de compras, cuando vaya a programar una orden de compra de algún producto, dado que el sistema opera en condiciones normales, quiero consultar el comportamiento histórico de los productos para determinar las cantidades adecuadas que se deben comprar. Esto debe pasar en menos de 10 segundos
+		
+4. Como personal de compras, cuando consulte el listado de proveedores, dado que el sistema opera en condiciones normales, quiero administrar el listado de proveedores con los que cuenta CCP para gestionar la base de datos. Esto debe pasar en menos de 5 segundos
+		
+5. Como personal de compras, cuando ingrese al ERP, dado que el sistema opera en condiciones normales, quiero consultar las compras realizadas en determinados períodos para generar reportes financieros de CCP. Esto debe pasar en menos de 5 segundos
+	
+Seguridad	
+
+1. Como personal de compra, cuando ingrese a la app, dado que el sistema opera normalmente, quiero que haya un proceso de autenticación el cual valida si se ha intentado ingresar más de 3 veces bloquee la cuenta y solo la pueda desbloquear con mi correo corporativo para evitar accesos no autorizados. Esto debe pasar el 100% de las veces
+		
+2. Como personal de compra, cuando consulte el listado de proveedores, dado que el sistema se encuentra bajo ataque, quiero que usuarios no autorizados no puedan consultar la información de los proveedores de CCP para evitar robo de información. Esto debe pasar el 100% de las veces
+		
+3. Como personal de compra, cuando ingrese al ERP, dado que el sistema se encuentra bajo ataque, quiero que la información de las compras realizadas se cifre para evitar hurtos de información. Esto debe pasar el 100% de las veces
+		
+4. Como personal de compra, cuando ingrese al ERP, dado que el sistema se encuentra bajo ataque, quiero que la información del listado de precios de fabrica de los productos se cifre para evitar hurto de dicha información. Esto debe pasar el 100% de veces
+		
+5. Como personal de compra, cuando realice una compra, dado que el sistema opera normalmente, quiero que los comprobantes de las compras realizadas queden cifrados al cargarlos en la plataforma para tener mejor manejo de esa información. Esto debe pasar el 100% de las veces
+	
+Escalabilidad	
+
+1. Como personal de compras, cuando vaya a programar una orden de compra de algún producto, dado que el sistema opera en condiciones de sobrecarga, quiero consultar el comportamiento histórico de los productos para determinar las cantidades adecuadas que se deben comprar sin importar la cantidad de productos a los que consulte esa información. Esto debe pasar en menos de 10 segundos el 99% de las veces para consultas menores a 50 productos
+		
+2. Como personal de compra, cuando realice una compra, dado que el sistema opera normalmente, quiero cargar a la plataforma los comprobantes de las compras realizadas para tener mejor manejo de esa información sin importar que diferentes usuarios estén realizando procesos de cargue de archivos de forma simultánea. Esto debe pasar el 99,9% de las veces en menos de 10 segundos
+		
+3. Como personal de compras, cuando consulte el listado de proveedores, dado que el sistema opera en condiciones normales, quiero administrar el listado de proveedores con los que cuenta CCP para gestionar la base de datos sin importar que otros usuarios estén consultando el listado simultáneamente. Esto debe pasar en menos de 5 segundos el 99% de las veces
+		
+4. Como personal de compras, cuando consulte algún producto en inventario, dado que el sistema opera en condiciones de sobrecarga, quiero un reporte de los productos que seleccione para analizar esta información sin importar el número de productos seleccionados. Esto debe pasar el 99% de las veces en menos de 30 segundos para reportes menores a 100 productos
+		
+5. Como personal de compra, cuando genere una orden de compra, dado que el sistema se encuentra operando en condiciones de sobrecarga, quiero poder generar ordenes de compra de forma simultánea para diferentes productos sin importar que otros usuarios estén generando otras órdenes de compra. Esto debe pasar el 99% de las veces en menos de 30 segundos para un máximo de 50 productos
+
+
+
+
+
 
 
