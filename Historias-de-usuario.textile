@@ -1,0 +1,51 @@
+STAKEHOLDER: Comercial	
+
+Disponibilidad	
+
+1. Como vendedor, cuando realice la consulta de las cantidades de un producto, dado que el sistema opera normalmente, quiero ver las cantidades existentes en las bodegas de CCP para poder saber cuántas cantidades puedo vender. Esto debe suceder el 99,9 % de las veces.
+		
+2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluídos para garantizar la entrega de los productos al cliente. Esto debe suceder el 99,9% de las veces.
+		
+3. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera normalmente, quiero ver el estado de la venta y sus detalles para realizar un seguimiento de la misma. Esto debe pasar el 99% de las veces
+		
+4. Como vendedor, cuando realizo visitas a los clientes, dado que el sistema opera normalmente, quiero cargar imágenes del estado de mis productos en los establecimientos de los clientes para tener evidencia de los hallazgos encontrados. Esto debe pasar el 90% de las veces 
+		
+5. Como vendedor, cuando consulto la lista de precios, dado que el sistema opera normalmente, quiero ver las promociones vigentes para cada producto para brindar una mejor asesoría. Esto debe pasar el 99,9% de las veces.
+
+Latencia	
+
+1. Como vendedor cuando realice la consulta de las cantidades de un producto, dado que el sistema opera normalmente, quiero ver las cantidades existentes en las bodegas de CCP para poder saber cuántas cantidades puedo vender. Esto debe suceder en 5 segundos.
+		
+2.  Como vendedor, cuando registro un pedido en el sistema, dado que el sistema opera normalmente, quiero que el sistema genere el pedido y aparte las cantidades de los productos incluídos para garantizar la entrega de los productos al cliente. Esto debe suceder en 3 segundos
+		
+3. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera normalmente, quiero ver el estado de la venta y sus detalles para realizar un seguimiento de la misma. Esto debe pasar en 3 segundos
+		
+4. Como vendedor, cuando realizo visitas a los clientes, dado que el sistema opera normalmente, quiero cargar imágenes del estado de mis productos en los establecimientos de los clientes para tener evidencia de los hallazgos encontrados. Esto debe pasar en 3 segundos
+		
+5. Como vendedor, cuando consulto la lista de precios, dado que el sistema opera normalmente, quiero ver las promociones vigentes para cada producto para brindar una mejor asesoría. Esto debe pasar en 4 segundos.
+
+Seguridad
+	
+1. Como vendedor, cuando consulte el estado de mis metas mensuales, dado que el sistema opera normalmente, quiero que esa información sea privada para evitar que alguien más tenga acceso a esa información. Esto debe suceder el 100% de las veces
+		
+2. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera normalmente, quiero tener acceso único a la venta que realicé para evitar que alguien más tenga acceso a esa información. Esto debe pasar el 100% de las veces
+		
+3. Como vendedor, cuando ingrese a la app, dado que el sistema opera normalmente, quiero que haya un proceso de autenticación el cual valida si se ha intentado ingresar más de 3 veces bloquee la cuenta y solo la pueda desbloquear con mi correo corporativo para evitar accesos no autorizados. Esto debe pasar el 100% de las veces
+		
+4. Como vendedor, cuando consulto el estado de una venta, dado que el sistema esta bajo ataque, quiero que los datos sean cifrados para proteger la información. Esto debe pasar el 99% de las veces
+		
+5. Como vendedor, cuando consulto la bonificación de mis ventas, dado que el sistema opera normalmente, quiero tener acceso privado a esa información. Esto debe pasar el 100% de las veces.
+
+Escalabilidad
+	
+1. Como vendedor de CCP, cuando acceda a la aplicación móvil, dado que el sistema opera con sobrecarga, quiero visualizar la lista de productos sin temor a no lograr conectarme, para validar la existencia en la bodega. Esto debe suceder en menos de 5 segundos, incluso con 250 vendedores conectados al tiempo, hasta por una hora. 
+
+2. Como vendedor de CCP, cuando acceda a la aplicación móvil, dado que el sistema opera con sobrecarga, quiero seleccionar la lista de productos escogidos por el cliente, para generar la orden de pedido. Esto debe suceder en menos de 8 segundos incluso con 250 vendedores conectados al tiempo, hasta por una hora.
+ 
+3. Como vendedor, cuando consulto el estado de una venta, dado que el sistema opera con sobrecarga, quiero ver el estado de la venta y sus detalles para realizar un seguimiento de la misma. Esto debe pasar el 99% de las veces en menos de 5 segundos incluso con 250 vendedores conectados al tiempo, hasta por una hora.
+
+4. Como vendedor, cuando consulto la lista de precios, dado que el sistema opera con sobrecarga, quiero ver las promociones vigentes para cada producto para brindar una mejor asesoría. Esto debe pasar el 99% de las veces en menos de 7 segundos incluso con 250 vendedores consultando al tiempo, hasta por una hora.
+
+5. Como vendedor, cuando realizo visitas a los clientes, dado que el sistema opera con sobrecarga, quiero cargar imágenes del estado de mis productos en los establecimientos de los clientes para tener evidencia de los hallazgos encontrados. Esto debe pasar en menos de 5 segundos el 90% de las veces incluso con 250 vendedores realizando la misma operación hasta por una hora.
+
+
